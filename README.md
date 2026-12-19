@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to_new_projects-1f8a4c?style=for-the-badge" alt="Open to new projects">
   <img src="https://img.shields.io/badge/Based_in-Kolkata%2C_India-14213d?style=for-the-badge" alt="Based in Kolkata, India">
-  <a href="https://www.instagram.com/_monk_x_/"><img src="https://img.shields.io/badge/Instagram-_monk_x_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/_monk_x_/"><img src="https://img.shields.io/badge/Instagram-__monk__x__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ---
